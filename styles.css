@@ -1,0 +1,33 @@
+:root{--bg:#f6f8fb;--panel:#ffffff;--accent:#4f46e5;--muted:#6b7280;--me:#dcfce7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:Segoe UI,Roboto,Arial,sans-serif;color:#111}
+.app{max-width:900px;margin:28px auto;padding:20px}
+.panel{background:var(--panel);border-radius:8px;box-shadow:0 6px 18px rgba(15,23,42,0.06);padding:18px}
+.auth-panel{width:380px;margin:0 auto}
+.auth-panel h2{text-align:center;margin:0 0 12px}
+.tabs{display:flex;gap:6px;margin-bottom:12px}
+.tabs button{flex:1;padding:8px;border-radius:6px;border:1px solid #e6e9ef;background:#fff;cursor:pointer}
+.tabs button.active{background:var(--accent);color:#fff;border-color:transparent}
+.form{display:flex;flex-direction:column;gap:8px}
+.form input{padding:10px;border-radius:6px;border:1px solid #e6e9ef}
+.form button{padding:10px;border-radius:6px;border:none;background:var(--accent);color:#fff;cursor:pointer}
+.hidden{display:none}
+.hint{font-size:13px;color:var(--muted);margin:6px 0 0}
+.hint a{color:var(--accent);cursor:pointer}
+.message{margin-top:8px;color:crimson}
+
+.chat-panel{max-width:900px}
+.chat-header{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;border-bottom:1px solid #eef2f6}
+.chat-main{min-height:360px;max-height:60vh;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
+.message-bubble{max-width:75%;padding:10px;border-radius:10px;background:#fff;border:1px solid #eef2f6}
+.message-row{display:flex;gap:8px;align-items:flex-end}
+.message-row.me{justify-content:flex-end}
+.message-row.me .message-bubble{background:var(--me)}
+.meta{font-size:12px;color:var(--muted);margin-bottom:6px}
+.message-form{display:flex;gap:8px;padding:12px;border-top:1px solid #eef2f6}
+.message-form input{flex:1;padding:10px;border-radius:8px;border:1px solid #e6e9ef}
+.message-form button{padding:10px;border-radius:8px;border:none;background:var(--accent);color:#fff}
+.presence{font-size:13px;color:var(--muted);margin-left:10px}
+.header-actions button{background:#fff;border:1px solid #e6e9ef;padding:6px 10px;border-radius:6px;cursor:pointer}
+
+@media(max-width:640px){.auth-panel{width:92%}.app{padding:12px}}
